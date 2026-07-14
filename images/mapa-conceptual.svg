@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa conceptual multiescala</title><desc id="desc">Del epigenoma celular a proteínas en LCR y plasma, las señales se conectan con sinapsis, proteostasis, inmunidad y clasificación clínica.</desc>
+  <rect width="1100" height="650" rx="3" fill="#fff"/>
+  <g fill="none" stroke="#aaa9a3" stroke-width="2"><path d="M550 115v70M550 265v60M550 405v60"/><path d="M550 225H240M550 225h310M550 365H240M550 365h310"/></g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="375" y="45" width="350" height="70" fill="#171717"/><text x="550" y="88" fill="#fff" font-family="Georgia, serif" font-size="28">Neurodegeneración humana</text>
+    <rect x="430" y="185" width="240" height="80" fill="#f7e7e9" stroke="#8f1d2c"/><text x="550" y="220" font-size="17" font-weight="700">BIOMARCADORES</text><text x="550" y="246" font-size="16">DDC · paneles · DAR</text>
+    <rect x="90" y="185" width="300" height="80" fill="#f0efeb" stroke="#777"/><text x="240" y="220" font-size="17" font-weight="700">COMPARTIMENTOS</text><text x="240" y="246" font-size="16">Plasma · LCR · tejido</text>
+    <rect x="710" y="185" width="300" height="80" fill="#e1eff0" stroke="#175a63"/><text x="860" y="220" font-size="17" font-weight="700">ESCALAS</text><text x="860" y="246" font-size="16">Proteína · red · célula</text>
+    <rect x="430" y="325" width="240" height="80" fill="#171717"/><text x="550" y="360" fill="#fff" font-size="17" font-weight="700">PROCESOS</text><text x="550" y="386" fill="#fff" font-size="16">comunes y específicos</text>
+    <rect x="90" y="325" width="300" height="80" fill="#f5ecdd" stroke="#a66c20"/><text x="240" y="355" font-size="16" font-weight="700">SINAPSIS · METABOLISMO</text><text x="240" y="382" font-size="16">plasticidad · glucólisis</text>
+    <rect x="710" y="325" width="300" height="80" fill="#f5ecdd" stroke="#a66c20"/><text x="860" y="355" font-size="16" font-weight="700">INMUNIDAD · PROTEOSTASIS</text><text x="860" y="382" font-size="16">matriz · agregación</text>
+    <rect x="350" y="465" width="400" height="90" fill="#e1eff0" stroke="#175a63" stroke-width="2"/><text x="550" y="500" font-size="17" font-weight="700">SALIDAS DE INVESTIGACIÓN</text><text x="550" y="528" font-family="Georgia, serif" font-size="22">Diagnóstico · estratificación · dianas</text>
+    <text x="550" y="606" fill="#5d625f" font-size="15">Asociación y priorización no equivalen a causalidad ni eficacia terapéutica.</text>
+  </g>
+</svg>
